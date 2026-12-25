@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="t d">
+  <title id="t">newaha + GOWS architecture</title>
+  <desc id="d">Apps call the WAHA-compatible HTTP API (NestJS), which talks over a unix-socket gRPC to the GOWS engine, a single Go process that manages many WhatsApp sessions through whatsmeow. No headless browser anywhere.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041b15"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#25d366"/>
+    </marker>
+    <style>
+      .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
+      .box{fill:#ffffff;fill-opacity:.05;stroke:#ffffff;stroke-opacity:.14}
+      .hot{fill:#25d366;fill-opacity:.08;stroke:#25d366;stroke-opacity:.5}
+      .ttl{font-size:16px;font-weight:650;fill:#f1f5f9}
+      .sub{font-size:12.5px;fill:#94a3b8}
+      .lbl{font-size:12px;fill:#64748b}
+      .flow{stroke-dasharray:6 6;animation:dash 1.2s linear infinite}
+      @keyframes dash{to{stroke-dashoffset:-12}}
+      @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="460" rx="20" fill="url(#bg)"/>
+
+  <rect x="330" y="44" width="620" height="392" rx="18" fill="none" stroke="#25d366" stroke-opacity=".35" stroke-dasharray="5 5"/>
+  <text x="350" y="68" class="mono" font-size="12.5" fill="#25d366">one host | docker compose</text>
+
+  <g class="sans">
+    <g transform="translate(40 120)">
+      <rect class="box" width="200" height="88" rx="12"/>
+      <text x="100" y="36" text-anchor="middle" class="ttl">Your apps</text>
+      <text x="100" y="58" text-anchor="middle" class="sub">bots | CRMs | n8n</text>
+      <text x="100" y="76" text-anchor="middle" class="sub">Chatwoot | scripts</text>
+    </g>
+
+    <g transform="translate(350 100)">
+      <rect class="hot" width="270" height="128" rx="12"/>
+      <text x="135" y="32" text-anchor="middle" class="ttl">WAHA-compatible HTTP API</text>
+      <text x="135" y="54" text-anchor="middle" class="sub mono">newaha | NestJS</text>
+      <text x="135" y="80" text-anchor="middle" class="sub">REST + Swagger + webhooks</text>
+      <text x="135" y="100" text-anchor="middle" class="sub">bounded caches | event batching</text>
+    </g>
+    <g transform="translate(350 272)">
+      <rect class="box" width="270" height="128" rx="12"/>
+      <text x="135" y="32" text-anchor="middle" class="ttl">RAM diet, by design</text>
+      <text x="135" y="56" text-anchor="middle" class="sub mono">--max-old-space-size=1024</text>
+      <text x="135" y="78" text-anchor="middle" class="sub">media download off by default</text>
+      <text x="135" y="98" text-anchor="middle" class="sub">16 MB gRPC cap, matched both sides</text>
+    </g>
+
+    <g transform="translate(670 100)">
+      <rect class="hot" width="260" height="128" rx="12"/>
+      <text x="130" y="32" text-anchor="middle" class="ttl">GOWS engine</text>
+      <text x="130" y="54" text-anchor="middle" class="sub mono">one Go process | unix socket</text>
+      <text x="135" y="80" text-anchor="middle" class="sub">thread-safe session manager</text>
+      <text x="130" y="100" text-anchor="middle" class="sub">messages | presence | newsletters</text>
+    </g>
+    <g transform="translate(670 272)">
+      <rect class="box" width="260" height="128" rx="12"/>
+      <text x="130" y="32" text-anchor="middle" class="ttl">whatsmeow</text>
+      <text x="130" y="56" text-anchor="middle" class="sub">native WhatsApp protocol in Go</text>
+      <text x="130" y="78" text-anchor="middle" class="sub">no Chromium, no Puppeteer,</text>
+      <text x="130" y="98" text-anchor="middle" class="sub">no per-session browser memory</text>
+    </g>
+
+    <g transform="translate(990 120)">
+      <rect class="box" width="170" height="88" rx="12"/>
+      <text x="85" y="36" text-anchor="middle" class="ttl">WhatsApp</text>
+      <text x="85" y="58" text-anchor="middle" class="sub">servers</text>
+      <text x="85" y="76" text-anchor="middle" class="sub mono">multi-device proto</text>
+    </g>
+
+    <text x="452" y="252" text-anchor="middle" class="lbl">small container friendly (Railway and co.)</text>
+    <text x="800" y="252" text-anchor="middle" class="lbl">many sessions, one process</text>
+    <text x="648" y="150" class="lbl" text-anchor="middle">gRPC</text>
+  </g>
+
+  <g fill="none" stroke-width="2.2">
+    <path class="flow" d="M240 164 H344" stroke="#25d366" marker-end="url(#ar)"/>
+    <path class="flow" d="M620 164 H664" stroke="#25d366" marker-end="url(#ar)"/>
+    <path class="flow" d="M930 164 H984" stroke="#25d366" marker-end="url(#ar)"/>
+    <path d="M800 228 V268" stroke="#25d366" marker-end="url(#ar)"/>
+    <path d="M485 272 V232" stroke="#25d366" stroke-opacity=".45" stroke-dasharray="3 5"/>
+  </g>
+</svg>

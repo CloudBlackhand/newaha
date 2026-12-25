@@ -2,11 +2,9 @@
 services:
   waha:
     restart: always
-    # https://waha.devlike.pro/docs/how-to/engines/#docker-images
-    # https://portal.devlike.pro/docker-image
-    image: devlikeapro/waha-plus
-    # WAHA Core
-    # image: devlikeapro/waha:latest
+    # Build from this repo: the image embeds the open GOWS engine binary
+    build: .
+    image: newaha
 
     # Add "dns" if you have a problem with resolving "web.whatsapp.com"
     dns:

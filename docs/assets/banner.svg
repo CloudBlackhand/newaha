@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+  <title id="t">newaha + GOWS</title>
+  <desc id="d">WhatsApp HTTP API tuned for scale: hundreds of numbers on one small server, with an open Go engine.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041b15"/>
+      <stop offset=".55" stop-color="#071a17"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#25d366"/>
+      <stop offset="1" stop-color="#128c7e"/>
+    </linearGradient>
+    <linearGradient id="tx" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#86efac"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".82" cy=".4" r=".6">
+      <stop offset="0" stop-color="#25d366" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#25d366" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+    </pattern>
+    <style>
+      .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
+      .pulse{animation:pulse 2.4s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+      .tile{fill:#25d366;fill-opacity:.16;stroke:#25d366;stroke-opacity:.3}
+      .on{fill:#25d366;fill-opacity:.55;animation:pulse 3s ease-in-out infinite}
+      @media (prefers-reduced-motion:reduce){.pulse,.on{animation:none}}
+    </style>
+  </defs>
+
+  <rect width="1280" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="420" rx="24" fill="url(#glow)"/>
+
+  <g transform="translate(64 60)">
+    <rect width="64" height="64" rx="18" fill="url(#lg)"/>
+    <path d="M32 14c-9.9 0-18 8-18 18 0 3.2.8 6.2 2.3 8.9L14 50l9.5-2.2c2.6 1.3 5.5 2 8.5 2 9.9 0 18-8 18-18s-8.1-18-18-18z" fill="#041b15"/>
+    <path d="M27.5 25.5c-.5-1.2-1-1.2-1.5-1.2h-1.2c-.4 0-1 .1-1.5.7-.5.6-2 1.9-2 4.7s2 5.5 2.3 5.9c.3.4 4 6.1 9.7 8.5 4.8 1.9 5.8 1.5 6.8 1.4 1-.1 3.2-1.3 3.6-2.6.4-1.3.4-2.4.3-2.6-.1-.2-.5-.4-1-.7-.5-.3-3.2-1.6-3.7-1.8-.5-.2-.9-.3-1.2.2-.4.5-1.4 1.8-1.7 2.1-.3.4-.6.4-1.2.2-3.3-1.6-5.4-4.3-6.8-6.4-.2-.3 0-.7.2-1l.8-1c.2-.3.3-.5.4-.9.1-.3 0-.6 0-.9l-1.7-4.1z" fill="#25d366"/>
+  </g>
+  <text x="148" y="94" class="sans" font-size="42" font-weight="700" fill="url(#tx)" letter-spacing="-1">newaha <tspan fill="#4b5563" font-weight="400">+</tspan> GOWS</text>
+  <text x="148" y="122" class="mono" font-size="13" fill="#64748b">WhatsApp HTTP API, tuned for scale</text>
+
+  <text x="64" y="196" class="sans" font-size="33" font-weight="650" fill="#f1f5f9" letter-spacing="-.5">Hundreds of numbers.</text>
+  <text x="64" y="236" class="sans" font-size="33" font-weight="650" fill="#f1f5f9" letter-spacing="-.5">One small server.</text>
+  <text x="64" y="272" class="sans" font-size="18" fill="#94a3b8">An open, memory-lean WAHA: the scaling path the</text>
+  <text x="64" y="296" class="sans" font-size="18" fill="#94a3b8">official project keeps behind its paid tier.</text>
+
+  <g transform="translate(64 322)">
+    <rect width="588" height="52" rx="12" fill="#020617" fill-opacity=".7" stroke="#25d366" stroke-opacity=".3"/>
+    <text x="20" y="32" class="mono" font-size="15" fill="#25d366">$</text>
+    <text x="38" y="32" class="mono" font-size="15" fill="#e2e8f0">docker compose up  <tspan fill="#64748b"># api + go engine, ready for sessions</tspan></text>
+  </g>
+
+  <g class="sans" font-size="14" font-weight="600">
+    <g transform="translate(64 390)">
+      <rect width="62" height="26" rx="13" fill="#ffffff" fill-opacity=".07"/>
+      <text x="31" y="17" text-anchor="middle" fill="#cbd5e1">Go</text>
+    </g>
+    <g transform="translate(136 390)">
+      <rect width="66" height="26" rx="13" fill="#ffffff" fill-opacity=".07"/>
+      <text x="33" y="17" text-anchor="middle" fill="#cbd5e1">gRPC</text>
+    </g>
+    <g transform="translate(212 390)">
+      <rect width="80" height="26" rx="13" fill="#ffffff" fill-opacity=".07"/>
+      <text x="40" y="17" text-anchor="middle" fill="#cbd5e1">NestJS</text>
+    </g>
+    <g transform="translate(302 390)">
+      <rect width="112" height="26" rx="13" fill="#ffffff" fill-opacity=".07"/>
+      <text x="56" y="17" text-anchor="middle" fill="#cbd5e1">Apache-2.0</text>
+    </g>
+  </g>
+
+  <g transform="translate(760 56)">
+    <text x="0" y="0" class="mono" font-size="12" fill="#64748b">SESSIONS</text>
+    <g transform="translate(0 14)">
+      <rect class="tile" x="0" y="0" width="40" height="40" rx="9"/>
+      <rect class="tile on" x="52" y="0" width="40" height="40" rx="9"/>
+      <rect class="tile" x="104" y="0" width="40" height="40" rx="9"/>
+      <rect class="tile" x="156" y="0" width="40" height="40" rx="9"/>
+      <rect class="tile on" style="animation-delay:.6s" x="208" y="0" width="40" height="40" rx="9"/>
+      <rect class="tile" x="260" y="0" width="40" height="40" rx="9"/>
+      <rect class="tile" x="312" y="0" width="40" height="40" rx="9"/>
+      <rect class="tile" x="364" y="0" width="40" height="40" rx="9"/>
+      <rect class="tile" x="0" y="52" width="40" height="40" rx="9"/>
+      <rect class="tile" x="52" y="52" width="40" height="40" rx="9"/>
+      <rect class="tile on" style="animation-delay:1.1s" x="104" y="52" width="40" height="40" rx="9"/>
+      <rect class="tile" x="156" y="52" width="40" height="40" rx="9"/>
+      <rect class="tile" x="208" y="52" width="40" height="40" rx="9"/>
+      <rect class="tile" x="260" y="52" width="40" height="40" rx="9"/>
+      <rect class="tile on" style="animation-delay:.3s" x="312" y="52" width="40" height="40" rx="9"/>
+      <rect class="tile" x="364" y="52" width="40" height="40" rx="9"/>
+      <rect class="tile on" style="animation-delay:1.7s" x="0" y="104" width="40" height="40" rx="9"/>
+      <rect class="tile" x="52" y="104" width="40" height="40" rx="9"/>
+      <rect class="tile" x="104" y="104" width="40" height="40" rx="9"/>
+      <rect class="tile" x="156" y="104" width="40" height="40" rx="9"/>
+      <rect class="tile" x="208" y="104" width="40" height="40" rx="9"/>
+      <rect class="tile on" style="animation-delay:.9s" x="260" y="104" width="40" height="40" rx="9"/>
+      <rect class="tile" x="312" y="104" width="40" height="40" rx="9"/>
+      <rect class="tile" x="364" y="104" width="40" height="40" rx="9"/>
+      <rect class="tile" x="0" y="156" width="40" height="40" rx="9"/>
+      <rect class="tile" x="52" y="156" width="40" height="40" rx="9"/>
+      <rect class="tile" x="104" y="156" width="40" height="40" rx="9"/>
+      <rect class="tile on" style="animation-delay:1.4s" x="156" y="156" width="40" height="40" rx="9"/>
+      <rect class="tile" x="208" y="156" width="40" height="40" rx="9"/>
+      <rect class="tile" x="260" y="156" width="40" height="40" rx="9"/>
+      <rect class="tile" x="312" y="156" width="40" height="40" rx="9"/>
+      <rect class="tile on" style="animation-delay:2s" x="364" y="156" width="40" height="40" rx="9"/>
+    </g>
+    <text x="0" y="242" class="mono" font-size="12" fill="#64748b">one engine process | no headless browser</text>
+    <text x="0" y="264" class="mono" font-size="12" fill="#64748b">bounded caches | 16 MB gRPC cap | batching</text>
+    <g transform="translate(0 284)">
+      <circle class="pulse" cx="6" cy="-4" r="4" fill="#25d366"/>
+      <text x="18" y="0" class="sans" font-size="13" font-weight="600" fill="#25d366">sessions come and go, memory stays flat</text>
+    </g>
+  </g>
+</svg>
